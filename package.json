@@ -53,15 +53,15 @@
     "@deepseek-ai/schemastery": "~3.20.0-alpha.2"
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "~4.2.0-alpha.2",
-    "@deepseek-ai/dsh-client-connection": "^0.3.0-alpha.1",
-    "@deepseek-ai/dsh-client-locale": "^0.3.0-alpha.1",
-    "@deepseek-ai/dsh-client-ui-plugin-manager": "^0.3.0-alpha.1",
-    "@deepseek-ai/dsh-client-ui-renderer": "^0.3.0-alpha.1",
-    "@deepseek-ai/dsh-client-ui-settings": "^0.3.0-alpha.1",
-    "@deepseek-ai/dsh-client-ui-slots": "^0.3.0-alpha.1",
-    "@deepseek-ai/dsh-llm": "^0.3.0-alpha.1",
-    "@deepseek-ai/dsh-tools": "^0.3.0-alpha.1",
+    "@deepseek-ai/cordis": ">=4.2.0-alpha.2 <5.0.0-0",
+    "@deepseek-ai/dsh-client-connection": ">=0.3.0-alpha.1 <0.5.0-0",
+    "@deepseek-ai/dsh-client-locale": ">=0.3.0-alpha.1 <0.5.0-0",
+    "@deepseek-ai/dsh-client-ui-plugin-manager": ">=0.3.0-alpha.1 <0.5.0-0",
+    "@deepseek-ai/dsh-client-ui-renderer": ">=0.3.0-alpha.1 <0.5.0-0",
+    "@deepseek-ai/dsh-client-ui-settings": ">=0.3.0-alpha.1 <0.5.0-0",
+    "@deepseek-ai/dsh-client-ui-slots": ">=0.3.0-alpha.1 <0.5.0-0",
+    "@deepseek-ai/dsh-llm": ">=0.3.0-alpha.1 <0.5.0-0",
+    "@deepseek-ai/dsh-tools": ">=0.3.0-alpha.1 <0.5.0-0",
     "react": "^19.3.1"
   },
   "peerDependenciesMeta": {
@@ -104,6 +104,7 @@
     "vitest": "^3.2.0"
   },
   "engines": {
-    "node": "^24.22.3 || >=26.13.1"
+    "node": "^24.22.3 || >=26.13.1",
+    "dsh": ">=0.3.0-alpha.1 <0.5.0-0"
   }
 }
